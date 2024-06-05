@@ -41,4 +41,18 @@ typedef struct
 }UART_IT_IDLE_Queue_t;
 ```
 
+### Creating the UART variable
+Here we declare a new variable and assign some parameters to it.
+1. The **IT_dataSize** is the maximum data packet size you'll ever expect.
+2. 
+```
+UART_IT_IDLE_Queue_t uart2 =
+{
+	.huart = &huart2,
+	.rx.queueSize = UART_IT_IDLE_QUEUE_SIZE,
+	.tx.queueSize = UART_IT_IDLE_QUEUE_SIZE,
+	.rx.IT_dataSize = 36
+};
+```
+
 # Document under construction
